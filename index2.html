@@ -1,0 +1,760 @@
+[27/11/2026 22:12] Bobur: <!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelajak Texnologiyalari | Bobur Murtazayev</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050816;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: #a5b4fc;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #22d3ee;
+}
+
+header {
+    background: #090d1b;
+    border-bottom: 1px solid #1e293b;
+    padding: 25px;
+    text-align: center;
+}
+
+.logotip {
+    font-size: 30px;
+    color: #22d3ee;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+header p {
+    color: #94a3b8;
+    margin: 10px 0 20px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav a {
+    border: 1px solid #263449;
+    background: #101827;
+    border-radius: 30px;
+    padding: 9px 16px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #142e48;
+    border-color: #22d3ee;
+}
+
+.bosh {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #080b18, #111b38, #080b18);
+}
+
+.bosh h1 {
+    font-size: 43px;
+    color: white;
+}
+
+.bosh h1 span {
+    color: #22d3ee;
+}
+
+.bosh p {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #aab8ce;
+}
+
+.bosh img {
+    width: 150px;
+    margin: 20px;
+}
+
+.tugma {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #22d3ee;
+    color: #020617;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tugma:hover {
+    background: #818cf8;
+    color: white;
+    transform: scale(1.05);
+}
+
+.konteyner {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.sarlavha {
+    text-align: center;
+    font-size: 30px;
+    color: #22d3ee;
+    margin-bottom: 15px;
+}
+
+.izoh {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+.kartalar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.karta {
+    background: #0d1425;
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.karta:hover {
+    transform: translateY(-6px);
+    border-color: #22d3ee;
+    box-shadow: 0 0 20px #22d3ee15;
+}
+
+.karta h3 {
+    color: #818cf8;
+    margin-bottom: 10px;
+}
+
+.karta p {
+    color: #aab8ce;
+}
+
+.belgi {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.bolim {
+    scroll-margin-top: 20px;
+}
+
+.ikkinchi {
+    background: #080d19;
+    border-top: 1px solid #172238;
+    border-bottom: 1px solid #172238;
+}
+
+ul, ol {
+    padding-left: 22px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #0d1425;
+}
+
+th, td {
+    border: 1px solid #263449;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    color: #22d3ee;
+    background: #121d32;
+}
+
+td {
+    color: #cbd5e1;
+}
+
+.shaxsiy {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+    align-items: center;
+    background: #0d1425;
+    border: 1px solid #263449;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.shaxsiy-rasm {
+    text-align: center;
+    font-size: 100px;
+}
+
+.shaxsiy h3 {
+    color: #22d3ee;
+    margin-bottom: 15px;
+}
+
+details {
+    background: #0d1425;
+    border: 1px solid #263449;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+
+summary {
+    color: #818cf8;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details p {
+    color: #aab8ce;
+    margin-top: 12px;
+}
+
+pre {
+    overflow-x: auto;
+    background: #020617;
+    border: 1px solid #263449;
+    padding: 20px;
+    border-radius: 12px;
+    color: #67e8f9;
+    margin-top: 15px;
+}
+
+blockquote {
+    border-left: 4px solid #22d3ee;
+    padding: 15px 20px;
+    background: #0d1425;
+    color: #cbd5e1;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #090d1b;
+    border-top: 1px solid #263449;
+    color: #94a3b8;
+}
+[27/11/2026 22:12] Bobur: footer h2 {
+    color: #22d3ee;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 600px) {
+    .bosh {
+        padding: 60px 18px;
+    }
+
+    .bosh h1 {
+        font-size: 30px;
+    }
+
+    .sarlavha {
+        font-size: 25px;
+    }
+
+    .konteyner {
+        padding: 40px 16px;
+    }
+
+    .shaxsiy {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logotip">🚀 KELAJAK TEXNOLOGIYALARI</div>
+    <p>Texnologiya • Dasturlash • Yangiliklar • Kelajak</p>
+
+    <nav>
+        <a href="#bosh">Bosh sahifa</a>
+        <a href="#texnologiya">Texnologiyalar</a>
+        <a href="#dasturlash">Dasturlash</a>
+        <a href="#xavfsizlik">Kiberxavfsizlik</a>
+        <a href="#suniy">Sun'iy intellekt</a>
+        <a href="#veb">Veb yaratish</a>
+        <a href="#men">Men haqimda</a>
+        <a href="#maqsad">Maqsadlarim</a>
+        <a href="#namunalar">Kod namunalari</a>
+        <a href="#qiziqarli">Qiziqarli ma'lumotlar</a>
+    </nav>
+</header>
+
+<!-- BOSH SAHIFA -->
+<section class="bosh bolim" id="bosh">
+
+    <img src="https://em-content.zobj.net/source/apple/391/rocket_1f680.png"
+         alt="Raketa">
+
+    <h1>KELAJAK <span>OLAMIGA</span> XUSH KELIBSIZ!</h1>
+
+    <p>
+        Dasturlash, sun'iy intellekt, kiberxavfsizlik
+        va zamonaviy texnologiyalar olamini kashf eting.
+        Kelajak sizni kutmoqda!
+    </p>
+
+    <a class="tugma" href="#texnologiya">Kashf qilish →</a>
+</section>
+
+<!-- TEXNOLOGIYALAR -->
+<section class="konteyner bolim" id="texnologiya">
+
+    <h2 class="sarlavha">🌐 Texnologiyalar olami</h2>
+    <p class="izoh">Texnologiyalar dunyoni har kuni o'zgartirmoqda</p>
+
+    <div class="kartalar">
+
+        <div class="karta">
+            <div class="belgi">💻</div>
+            <h3>Texnologiya</h3>
+            <p>Texnologiyalar inson hayotini yengillashtiradi va yangi imkoniyatlar yaratadi.</p>
+        </div>
+
+        <div class="karta">
+            <div class="belgi">🌍</div>
+            <h3>Internet</h3>
+            <p>Internet butun dunyodagi insonlar, qurilmalar va ma'lumotlarni bog'laydi.</p>
+        </div>
+
+        <div class="karta">
+            <div class="belgi">⚡</div>
+            <h3>Yangiliklar</h3>
+            <p>Yangi g'oyalar va ixtirolar kelajakni yanada yaxshilashga yordam beradi.</p>
+        </div>
+
+        <div class="karta">
+            <div class="belgi">🧠</div>
+            <h3>Bilim</h3>
+            <p>Bilim — orzularni amalga oshirish uchun eng kuchli vositalardan biri.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- DASTURLASH -->
+<section class="ikkinchi konteyner bolim" id="dasturlash">
+
+    <h2 class="sarlavha">💻 Dasturlash</h2>
+    <p class="izoh">Kod yozishni o'rganing va yangi narsalar yarating</p>
+
+    <div class="kartalar">
+
+        <div class="karta">
+            <h3>HTML</h3>
+            <p>Veb-sahifalarning tuzilishini yaratadi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>CSS</h3>
+            <p>Veb-sahifalarga rang, bezak va ko'rinish beradi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>JavaScript</h3>
+            <p>Veb-sahifalarni harakatli va interaktiv qiladi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Python</h3>
+            <p>Sun'iy intellekt, avtomatlashtirish va dasturlar yaratishda ishlatiladi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>C++</h3>
+            <p>Algoritmlar, dasturlash musobaqalari va dastur yaratishda ishlatiladi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>SQL</h3>
+            <p>Ma'lumotlar omborini boshqarish va ular bilan ishlash uchun ishlatiladi.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- KIBERXAVFSIZLIK -->
+<section class="konteyner bolim" id="xavfsizlik">
+
+    <h2 class="sarlavha">🔐 Kiberxavfsizlik</h2>
+    <p class="izoh">Raqamli dunyoni himoya qilish</p>
+
+    <div class="kartalar">
+[27/11/2026 22:12] Bobur: <div class="karta">
+            <h3>Tarmoq xavfsizligi</h3>
+            <p>Kompyuter tarmoqlarini o'rganish va himoya qilish.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Etik xakerlik</h3>
+            <p>Ruxsat bilan tizimdagi zaifliklarni aniqlash va bartaraf etish.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Raqamli tekshiruv</h3>
+            <p>Raqamli ma'lumotlarni tekshirish va tahlil qilish.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Axborot himoyasi</h3>
+            <p>Muhim ma'lumotlarni begona kirishdan himoyalash.</p>
+        </div>
+
+    </div>
+
+    <h3 style="margin-top:30px;color:#22d3ee;">Asosiy xavfsizlik qoidalari</h3>
+
+    <ul>
+        <li>Murakkab parollardan foydalaning.</li>
+        <li>Shubhali havolalarni ochmang.</li>
+        <li>Dasturlarni yangilab turing.</li>
+        <li>Shaxsiy ma'lumotlaringizni himoya qiling.</li>
+        <li>Ikki bosqichli himoyani yoqing.</li>
+    </ul>
+</section>
+
+<!-- SUN'IY INTELLEKT -->
+<section class="ikkinchi konteyner bolim" id="suniy">
+
+    <h2 class="sarlavha">🤖 Sun'iy intellekt</h2>
+    <p class="izoh">Ertangi kunni shakllantirayotgan texnologiya</p>
+
+    <div class="kartalar">
+
+        <div class="karta">
+            <h3>Mashinaviy o'rganish</h3>
+            <p>Kompyuterlar ma'lumotlardan qonuniyatlarni o'rganadi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Robototexnika</h3>
+            <p>Turli vazifalarni bajarish uchun yaratilgan aqlli qurilmalar.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Kompyuter ko'rishi</h3>
+            <p>Tizimlarning tasvir va ko'rinishlarni tahlil qilishi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Aqlli yordamchilar</h3>
+            <p>Insonlarga turli vazifalarda yordam beradigan sun'iy intellekt.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- VEB YARATISH -->
+<section class="konteyner bolim" id="veb">
+
+    <h2 class="sarlavha">🌍 Veb-sayt yaratish</h2>
+    <p class="izoh">Veb-saytlar qanday yaratiladi?</p>
+
+    <div class="kartalar">
+
+        <div class="karta">
+            <h3>Old qism</h3>
+            <p>Foydalanuvchi ko'radigan va foydalanadigan sayt qismi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Orqa qism</h3>
+            <p>Saytning ichki ishlashi, serveri va asosiy amallari.</p>
+        </div>
+
+        <div class="karta">
+            <h3>Ma'lumotlar ombori</h3>
+            <p>Sayt va dasturlarda foydalaniladigan ma'lumotlarni saqlaydi.</p>
+        </div>
+
+        <div class="karta">
+            <h3>To'liq dasturchi</h3>
+            <p>Saytning old va orqa qismlarini yaratish bilan shug'ullanadi.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MEN HAQIMDA -->
+<section class="ikkinchi konteyner bolim" id="men">
+
+    <h2 class="sarlavha">👨‍💻 Men haqimda</h2>
+    <p class="izoh">Men kimman?</p>
+
+    <div class="shaxsiy">
+
+        <div class="shaxsiy-rasm">👨🏻‍💻</div>
+
+        <div>
+            <h3>Bobur Murtazayev</h3>
+
+            <p>
+                Men dasturlash, texnologiyalar, kompyuter ilmi
+                va raqamli olamga qiziqadigan o'quvchiman.
+                Kelajakda bilimlarimni rivojlantirib,
+                turli loyihalar yaratishni va professional
+                dasturchi bo'lishni istayman.
+            </p>
+
+            <p>📍 O'zbekiston, Samarqand viloyati, Ishtixon tumani</p>
+            <p>🏫 2-sonli IDUM</p>
+            <p>📚 Sinf: 10-A</p>
+            <p>💻 Qiziqishim: Dasturlash va axborot texnologiyalari</p>
+        </div>
+
+    </div>
+
+    <h3 style="margin-top:35px;color:#22d3ee;">Mening qiziqishlarim</h3>
+
+    <div class="kartalar">
+
+        <div class="karta">
+            <h3>💻 Dasturlash</h3>
+            <p>Kod yozishni va turli loyihalar yaratishni o'rganish.</p>
+        </div>
+
+        <div class="karta">
+            <h3>🔐 Kiberxavfsizlik</h3>
+            <p>Kompyuter xavfsizligi va raqamli himoyani o'rganish.</p>
+        </div>
+[27/11/2026 22:12] Bobur: <div class="karta">
+            <h3>🧩 Algoritmlar</h3>
+            <p>Mantiqiy fikrlash va masalalar yechish qobiliyatini oshirish.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MAQSADLAR -->
+<section class="konteyner bolim" id="maqsad">
+
+    <h2 class="sarlavha">🎯 Mening maqsadlarim</h2>
+    <p class="izoh">Katta orzular. Tinimsiz mehnat. To'xtovsiz rivojlanish.</p>
+
+    <div class="kartalar">
+
+        <div class="karta">
+            <h3>01 — O'rganish</h3>
+            <p>Dasturlash tillari va kompyuter ilmi asoslarini o'rganish.</p>
+        </div>
+
+        <div class="karta">
+            <h3>02 — Mashq qilish</h3>
+            <p>Algoritmlar ustida ishlash va masalalar yechish.</p>
+        </div>
+
+        <div class="karta">
+            <h3>03 — Yaratish</h3>
+            <p>Veb-saytlar, dasturlar va foydali loyihalar yaratish.</p>
+        </div>
+
+        <div class="karta">
+            <h3>04 — Rivojlanish</h3>
+            <p>Mahoratli dasturchi bo'lish va bilimlarimni oshirib borish.</p>
+        </div>
+
+    </div>
+
+    <h3 style="margin-top:30px;color:#22d3ee;">Mening o'rganish rejam</h3>
+
+    <table>
+        <tr>
+            <th>Bosqich</th>
+            <th>Yo'nalish</th>
+            <th>Maqsad</th>
+        </tr>
+
+        <tr>
+            <td>01</td>
+            <td>HTML</td>
+            <td>Sayt tuzilishini yaratish</td>
+        </tr>
+
+        <tr>
+            <td>02</td>
+            <td>CSS</td>
+            <td>Saytlarni bezash</td>
+        </tr>
+
+        <tr>
+            <td>03</td>
+            <td>JavaScript</td>
+            <td>Saytni harakatlantirish</td>
+        </tr>
+
+        <tr>
+            <td>04</td>
+            <td>Python / C++</td>
+            <td>Dasturlash mantiqini o'rganish</td>
+        </tr>
+
+        <tr>
+            <td>05</td>
+            <td>Algoritmlar</td>
+            <td>Masala yechish mahoratini oshirish</td>
+        </tr>
+
+        <tr>
+            <td>06</td>
+            <td>Loyihalar</td>
+            <td>Haqiqiy dasturlar yaratish</td>
+        </tr>
+    </table>
+</section>
+
+<!-- KOD NAMUNALARI -->
+<section class="ikkinchi konteyner bolim" id="namunalar">
+
+    <h2 class="sarlavha">⌨️ Kod namunalari</h2>
+    <p class="izoh">Kichik qadamlar katta natijalarga olib keladi</p>
+
+    <div class="karta">
+        <h3>HTML namunasi</h3>
+
+        <pre>&lt;h1&gt;Salom dunyo!&lt;/h1&gt;
+&lt;p&gt;Men dasturlashni o'rganyapman.&lt;/p&gt;</pre>
+    </div>
+
+    <div class="karta" style="margin-top:20px;">
+        <h3>Python namunasi</h3>
+
+        <pre>ism = "Bobur"
+print("Salom", ism)
+print("Dasturlashga xush kelibsiz!")</pre>
+    </div>
+
+    <div class="karta" style="margin-top:20px;">
+        <h3>C++ namunasi</h3>
+
+        <pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Salom dunyo!";
+    return 0;
+}</pre>
+    </div>
+</section>
+
+<!-- QIZIQARLI MA'LUMOTLAR -->
+<section class="konteyner bolim" id="qiziqarli">
+
+    <h2 class="sarlavha">🧠 Qiziqarli ma'lumotlar</h2>
+    <p class="izoh">Texnologiyalar haqida ajoyib ma'lumotlar</p>
+
+    <details>
+        <summary>🚀 1-ma'lumot — Kompyuterlar</summary>
+        <p>Kompyuterlar qisqa vaqt ichida milliardlab amallarni bajarishi mumkin.</p>
+    </details>
+
+    <details>
+        <summary>🌐 2-ma'lumot — Internet</summary>
+        <p>Internet butun dunyo bo'ylab insonlar va qurilmalarni bog'laydi.</p>
+    </details>
+
+    <details>
+        <summary>💻 3-ma'lumot — HTML</summary>
+        <p>HTML veb-sahifalarning tuzilishini yaratish uchun ishlatiladi.</p>
+    </details>
+
+    <details>
+        <summary>🐍 4-ma'lumot — Python</summary>
+        <p>Python avtomatlashtirish, sun'iy intellekt va ma'lumotlarni tahlil qilishda ishlatiladi.</p>
+    </details>
+
+    <details>
+        <summary>🤖 5-ma'lumot — Sun'iy intellekt</summary>
+        <p>Sun'iy intellekt ma'lumotlarni tahlil qilish va qonuniyatlarni aniqlashga yordam beradi.</p>
+    </details>
+[27/11/2026 22:12] Bobur: <details>
+        <summary>🔐 6-ma'lumot — Kiberxavfsizlik</summary>
+        <p>Kiberxavfsizlik ma'lumotlar va raqamli tizimlarni himoya qilishga yordam beradi.</p>
+    </details>
+
+</section>
+
+<!-- YAKUNIY QISM -->
+<section class="bosh bolim" id="yakun">
+
+    <h1>SENING <span>KELAJAGING</span> BUGUN BOSHLANADI!</h1>
+
+    <p>
+        Har bir mutaxassis bir paytlar boshlovchi bo'lgan.
+        Har bir dasturchi ilk kodidan boshlagan.
+        Sening yo'ling endi boshlanmoqda.
+    </p>
+
+    <blockquote>
+        "O'rganishdan to'xtama. Yaratishdan to'xtama.
+        Kelajagingni bugungi harakatlaring bilan qur."
+    </blockquote>
+
+    <a class="tugma" href="#bosh">🚀 Bosh sahifaga qaytish</a>
+
+</section>
+
+<footer>
+    <h2>KELAJAK TEXNOLOGIYALARI</h2>
+    <p>Texnologiya • Dasturlash • Yangiliklar • Kelajak</p>
+    <p>Bobur Murtazayev tomonidan yaratildi</p>
+    <p>Samarqand, O'zbekiston</p>
+    <p>© 2026 Kelajak Texnologiyalari</p>
+    <a href="#bosh">↑ Yuqoriga qaytish</a>
+</footer>
+
+</body>
+</html>
